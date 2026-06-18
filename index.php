@@ -29,8 +29,8 @@ $link_array = array("About","Trainers","Classes","Prices","Gallery","Contact","S
                 <div class = "dropdown">
                     <div id="myDropdown" class="dropdown-content">
                         <?php echo_links();?>
-                        <a href="https://www.facebook.com/spartaeastbourne/">Facebook</a>
-                        <a href="https://www.instagram.com/adamurbanskimma/">Instagram</a>
+                        <!--<a href="https://www.facebook.com/spartaeastbourne/">Facebook</a>-->
+                        <!--<a href="https://www.instagram.com/adamurbanskimma/">Instagram</a>-->
                     </div>	
                 </div>
             </div>
@@ -41,9 +41,9 @@ $link_array = array("About","Trainers","Classes","Prices","Gallery","Contact","S
 			</div>
 			
 			<div id="social_icons">
-				<a href="http://www.riofighters.com.br/"><img src="img/rioFightersLogo.png" id="rioFightersLogo"></img></a>
-				<a href="https://www.facebook.com/spartaeastbourne/"><img src="img/icons/facebook.png"></a>
-				<a href="https://www.instagram.com/adamurbanskimma/"><img src="img/icons/instagram.png"></a>
+				<!--<a href="http://www.riofighters.com.br/"><img src="img/rioFightersLogo.png" id="rioFightersLogo"></img></a>-->
+				<!--<a href="https://www.facebook.com/spartaeastbourne/"><img src="img/icons/facebook.png"></a>-->
+				<!--<a href="https://www.instagram.com/adamurbanskimma/"><img src="img/icons/instagram.png"></a>-->
 			</div>
 
 			<div id="navbar">
@@ -75,7 +75,7 @@ $link_array = array("About","Trainers","Classes","Prices","Gallery","Contact","S
 				The philosophy of respect is practiced throughout the gym and all are welcomed to train in an ego free environment. Enjoying your time while training is of paramount importance at Sparta. Training at Sparta is open to all ages, abilities, backgrounds and experience levels, from the complete beginner to the serious athlete both male and female. Come along, get fit, get in shape, meet new people and above all have fun!
 				<br><br>
 				
-				<div id="bottomDetails">For more information give us a call on 07983 609 265 or 01323 351914.
+				<div id="bottomDetails">For more information give us a call on (removed) or (removed).
 
 				<br>
 
@@ -121,7 +121,7 @@ $link_array = array("About","Trainers","Classes","Prices","Gallery","Contact","S
 						<p>The owner of Sparta MMA and Lead Trainer has been involved in the sports industry for over 20 years. He holds WKMA Pro MMA Lightweight Title and his MMA record is 5-0. He’s been competing successively in a many Freestyle Wrestling and Submission Grappling competitions in UK and in Europe. 
 
 						<p>Born in Poland, Adam started freestyle wrestling at the age of 13 years old. Since then, he has been training and competing in MMA gyms all over the world. <br><br>
-						His main coach is <a href="http://www.ufc.com/fighter/Milton-Vieira?id=">Milton Vieira,</a> who is the owner of Rio Fighters gym in Brazil. He is a former fighter in UFC Pride and has a black belt in Jiu-Jitsu and Lute Livre.<br><br>
+						His main coach is <!--<a href="http://www.ufc.com/fighter/Milton-Vieira?id=">-->Milton Vieira,</a> who is the owner of Rio Fighters gym in Brazil. He is a former fighter in UFC Pride and has a black belt in Jiu-Jitsu and Lute Livre.<br><br>
 
 						Adam holds a number of specialised qualification certificates in:<br></p>
 
@@ -218,14 +218,15 @@ $link_array = array("About","Trainers","Classes","Prices","Gallery","Contact","S
 					<div class='embedsocial-album' data-ref="2e395bb5f0040fd360a6b509a3e79b0a4d7a5198"></div>
 					
 					<div id="galleryVideos">
-						<!-- Hi Computer Nerds! Yes! You can watch the old videos by using these links! <iframe class="galleryVideo" src="https://www.youtube.com/embed/jXkU3vFYsiA" frameborder="0" allowfullscreen></iframe>
-						<iframe class="galleryVideo"  src="https://www.youtube.com/embed/txbOZrz30BQ" frameborder="0" allowfullscreen></iframe>
+						
+						<!-- old video links
 						<iframe class="galleryVideo"  src="https://www.youtube.com/embed/LXCCa7H9ASE" frameborder="0" allowfullscreen></iframe>
-						<iframe class="galleryVideo"  src="https://www.youtube.com/embed/EsiFklp2f9E" frameborder="0" allowfullscreen></iframe>-->
+						<iframe class="galleryVideo"  src="https://www.youtube.com/embed/EsiFklp2f9E" frameborder="0" allowfullscreen></iframe>
 
 						<iframe class="galleryVideo"  src="https://www.youtube.com/embed/9Hdf_CLLEfg" frameborder="0" allowfullscreen></iframe>
 						<!-- Youtube blocked this video.<iframe class="galleryVideo"  src="https://www.youtube.com/embed/RbuOcFjCf88" frameborder="0" allowfullscreen></iframe>-->
-						<iframe class="galleryVideo"  src="https://www.youtube.com/embed/qIOY36jdVCg" frameborder="0" allowfullscreen></iframe>
+						<!--<iframe class="galleryVideo"  src="https://www.youtube.com/embed/qIOY36jdVCg" frameborder="0" allowfullscreen></iframe>-->
+							(Videos commented out for demo purposes)
 					</div>
 
 
@@ -242,16 +243,16 @@ $link_array = array("About","Trainers","Classes","Prices","Gallery","Contact","S
 
 			<p>
 				Our Address Is:
-				81/83 Dudley Road, 
+				<!--81/83 Dudley Road, 
 				Eastbourne, East Sussex, BN22 8HE <br>
 				For more information, give us a call on
-				07983 609 265 or 01323 351914.
+				07983 609 265 or 01323 351914.-->
 				<br>
 				<br>
 			</p>
 			<br>
 			    
-			    <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2522.927337190543!2d0.29190376287921815!3d50.77692054347739!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47df71457d9560d5%3A0x30192434bc387936!2sSparta+MMA!5e0!3m2!1sen!2suk!4v1488297043741" width="800" height="600" frameborder="0" style="border:0" allowfullscreen></iframe>
+			    <!--<iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2522.927337190543!2d0.29190376287921815!3d50.77692054347739!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47df71457d9560d5%3A0x30192434bc387936!2sSparta+MMA!5e0!3m2!1sen!2suk!4v1488297043741" width="800" height="600" frameborder="0" style="border:0" allowfullscreen></iframe>--> (Map link removed in demo mode)
 
 			<br>
 				
